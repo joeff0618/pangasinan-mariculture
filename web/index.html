@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English ↔ Pangasinense Mariculture Glossary &amp; Translator</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="header-text">
+      <h1>English ↔ Pangasinense Mariculture Prototype</h1>
+      <p>Mariculture glossary and bidirectional translator backed by the local lexicon, morphological rule engine, and corpus.</p>
+    </div>
+
+    <nav class="tab-nav" role="tablist" aria-label="Main sections">
+      <button
+        type="button"
+        id="tab-glossary"
+        class="tab-btn active"
+        role="tab"
+        aria-selected="true"
+        aria-controls="panel-glossary"
+      >
+        Glossary
+      </button>
+      <button
+        type="button"
+        id="tab-translator"
+        class="tab-btn"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-translator"
+      >
+        Translator
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- TAB 1 (MAIN PAGE): Categorized, searchable Mariculture Glossary -->
+    <section
+      id="panel-glossary"
+      class="tab-panel"
+      role="tabpanel"
+      aria-labelledby="tab-glossary"
+    >
+      <div class="glossary-toolbar">
+        <div class="search-row">
+          <input
+            type="search"
+            id="glossary-search"
+            placeholder="Search mariculture terms or descriptions (English or Pangasinense)..."
+            aria-label="Search mariculture terms"
+          />
+          <button type="button" id="btn-reset-filters" class="btn-secondary" hidden>Reset</button>
+        </div>
+
+        <div id="category-filters" class="category-pills" role="group" aria-label="Filter by category">
+          <!-- Category filter buttons populated dynamically -->
+        </div>
+
+        <div id="glossary-count" class="glossary-count">Loading mariculture words...</div>
+      </div>
+
+      <h2>Mariculture Words</h2>
+      <div class="two-columns">
+        <div class="column">
+          <h3>English</h3>
+          <div id="en-samples" class="sample-list">Loading...</div>
+        </div>
+
+        <div class="column">
+          <h3>Pangasinense</h3>
+          <div id="pag-samples" class="sample-list">Loading...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: Bidirectional Translator -->
+    <section
+      id="panel-translator"
+      class="tab-panel"
+      role="tabpanel"
+      aria-labelledby="tab-translator"
+      hidden
+    >
+      <div class="two-columns">
+        <div class="column box">
+          <div class="column-header">
+            <label for="en-text"><strong>English</strong></label>
+          </div>
+          <textarea
+            id="en-text"
+            rows="6"
+            placeholder="Type English word or sentence (e.g., fishpond, There are fish in the water.)"
+          ></textarea>
+        </div>
+
+        <div class="column box">
+          <div class="column-header">
+            <label for="pag-text"><strong>Pangasinense</strong></label>
+          </div>
+          <textarea
+            id="pag-text"
+            rows="6"
+            placeholder="Type Pangasinense word or sentence (e.g., pokókan, mankalap, Mankalap ira ed dayat.)"
+          ></textarea>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <span id="status-text">Type in either box or select a term from the Glossary tab.</span>
+        <button type="button" id="btn-clear" class="btn-clear">Clear</button>
+      </div>
+
+      <details id="analysis-details">
+        <summary>Word &amp; Morphological Analysis</summary>
+        <pre id="analysis-output">No translation run yet.</pre>
+      </details>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

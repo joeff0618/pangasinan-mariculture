@@ -1,0 +1,735 @@
+
+{
+  "schema_version": "1.0",
+  "language": "Pangasinan",
+  "source_categories": {
+    "np": "non-past",
+    "p": "past"
+  },
+  "pos_change": {
+      "from": "noun",
+      "to": "verb"
+  },
+  "nasal_replacement_mappings": {
+    "p": "m",
+    "b": "m",
+    "t": "n",
+    "d": "n",
+    "s": "n",
+    "k": "ng",
+    "'": "ng"
+  },
+  "affixes": {
+    "on-": {
+      "type": "prefix",
+      "form": "on-",
+      "position": "prefix",
+      "category": "active",
+      "function": "indicative_neutral",
+      "tense_aspect": "np",
+      "voice": "active",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "on_indicative_np",
+          "operation": "prepend",
+          "value": "on",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "-inm-": {
+      "type": "infix",
+      "form": "-inm-",
+      "position": "infix",
+      "category": "active",
+      "function": "indicative_neutral",
+      "tense_aspect": "p",
+      "voice": "active",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "inm_indicative_p",
+          "operation": "insert_after_first_consonant",
+          "value": "inm",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "man-": {
+      "type": "prefix",
+      "form": "man-",
+      "position": "prefix",
+      "category": "active",
+      "function": "purposive_implicit_transitivity",
+      "tense_aspect": "np",
+      "voice": "active",
+      "transitivity": "implicit",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "man_purposive_np",
+          "operation": "prepend",
+          "value": "man",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "nan-": {
+      "type": "prefix",
+      "form": "nan-",
+      "position": "prefix",
+      "category": "active",
+      "function": "purposive_implicit_transitivity",
+      "tense_aspect": "p",
+      "voice": "active",
+      "transitivity": "implicit",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "nan_purposive_p",
+          "operation": "prepend",
+          "value": "nan",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "mang-": {
+      "type": "prefix",
+      "form": "mang-",
+      "position": "prefix",
+      "category": "active",
+      "function": "indicative_implicit_transitivity",
+      "tense_aspect": "np",
+      "voice": "active",
+      "transitivity": "implicit",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "mang_indicative_np",
+          "operation": "append",
+          "value": "mang",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "ang-": {
+      "type": "prefix",
+      "form": "ang-",
+      "position": "prefix",
+      "category": "active",
+      "function": "indicative_implicit_transitivity",
+      "tense_aspect": "p",
+      "voice": "active",
+      "transitivity": "implicit",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "ang_indicative_p",
+          "operation": "append",
+          "value": "ang",
+          "conditions": {
+            "replace_first_consonant": true
+          }
+        }
+      ]
+    },
+
+    "mañgi-": {
+      "type": "prefix",
+      "form": "mañgi-",
+      "position": "prefix",
+      "category": "active",
+      "function": "indicative_explicit_transitivity",
+      "tense_aspect": "np",
+      "voice": "active",
+      "transitivity": "explicit",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "manggi_explicit_np",
+          "operation": "prepend",
+          "value": "mañgi",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "añgi-": {
+      "type": "prefix",
+      "form": "añgi-",
+      "position": "prefix",
+      "category": "active",
+      "function": "indicative_explicit_transitivity",
+      "tense_aspect": "p",
+      "voice": "active",
+      "transitivity": "explicit",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "anggi_explicit_p",
+          "operation": "prepend",
+          "value": "añgi",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "mi-": {
+      "type": "prefix",
+      "form": "mi-",
+      "position": "prefix",
+      "category": "active",
+      "function": "mutual",
+      "tense_aspect": "np",
+      "voice": "active",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "mi_mutual_np",
+          "operation": "prepend",
+          "value": "mi",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "aki-": {
+      "type": "prefix",
+      "form": "aki-",
+      "position": "prefix",
+      "category": "active",
+      "function": "mutual",
+      "tense_aspect": "p",
+      "voice": "active",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "aki_mutual_p",
+          "operation": "prepend",
+          "value": "aki",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "paka-": {
+      "type": "prefix",
+      "form": "paka-",
+      "position": "prefix",
+      "category": "active",
+      "function": "non_deliberate",
+      "tense_aspect": "np",
+      "voice": "active",
+      "compatible_pos": ["verb", "noun"],
+      "rules": [
+        {
+          "rule_id": "paka_non_deliberate_np",
+          "operation": "prepend",
+          "value": "paka",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "aka-": {
+      "type": "prefix",
+      "form": "aka-",
+      "position": "prefix",
+      "category": "active",
+      "function": "non_deliberate",
+      "tense_aspect": "p",
+      "voice": "active",
+      "compatible_pos": ["verb", "noun"],
+      "rules": [
+        {
+          "rule_id": "aka_non_deliberate_p",
+          "operation": "prepend",
+          "value": "aka",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "-en": {
+      "type": "suffix",
+      "form": "-en",
+      "position": "suffix",
+      "category": "passive",
+      "function": "neutral",
+      "tense_aspect": "np",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "en_passive_np",
+          "operation": "append",
+          "value": "en",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "-in-": {
+      "type": "infix",
+      "form": "-in-",
+      "position": "infix",
+      "category": "passive",
+      "function": "neutral",
+      "tense_aspect": "p",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "in_passive_p",
+          "operation": "insert_after_first_consonant",
+          "value": "in",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "i-": {
+      "type": "prefix",
+      "form": "i-",
+      "position": "prefix",
+      "category": "passive",
+      "function": "deliberate",
+      "tense_aspect": "np",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "i_deliberate_p",
+          "operation": "prepend",
+          "value": "i",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "in-": {
+      "type": "prefix",
+      "form": "in-",
+      "position": "prefix",
+      "category": "passive",
+      "function": "deliberate",
+      "tense_aspect": "p",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "in_deliberate_np",
+          "operation": "prepend",
+          "value": "in",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "na-": {
+      "type": "prefix",
+      "form": "na-",
+      "position": "prefix",
+      "category": "passive",
+      "function": "potential",
+      "tense_aspect": "np",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "na_potential_np",
+          "operation": "prepend",
+          "value": "na",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "a-": {
+      "type": "prefix",
+      "form": "a-",
+      "position": "prefix",
+      "category": "passive",
+      "function": "potential",
+      "tense_aspect": "p",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "a_potential_p",
+          "operation": "prepend",
+          "value": "a",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "i-...-an": {
+      "type": "circumfix",
+      "form": "i-...-an",
+      "position": ["prefix", "suffix"],
+      "category": "benefactive",
+      "function": "neutral",
+      "tense_aspect": "np",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "i_an_benefactive_np",
+          "operation": "wrap",
+          "prefix": "i",
+          "suffix": "an",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "in-...-an": {
+      "type": "circumfix",
+      "form": "in-...-an",
+      "position": ["prefix", "suffix"],
+      "category": "benefactive",
+      "function": "neutral",
+      "tense_aspect": "p",
+      "voice": "passive",
+      "compatible_pos": ["verb", "noun"],
+      "rules": [
+        {
+          "rule_id": "in_an_benefactive_p",
+          "operation": "wrap",
+          "prefix": "in",
+          "suffix": "an",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "pan-": {
+      "type": "prefix",
+      "form": "pan-",
+      "position": "prefix",
+      "category": "instrumental",
+      "function": "neutral",
+      "tense_aspect": "np",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "pan_instrumental_np",
+          "operation": "prepend",
+          "value": "pan",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "ipan-": {
+      "type": "prefix",
+      "form": "ipan-",
+      "position": "prefix",
+      "category": "instrumental",
+      "function": "neutral",
+      "tense_aspect": "np",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "ipan_instrumental_np",
+          "operation": "prepend",
+          "value": "ipan",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "inpan-": {
+      "type": "prefix",
+      "form": "inpan-",
+      "position": "prefix",
+      "category": "instrumental",
+      "function": "neutral",
+      "tense_aspect": "p",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "inpan_instrumental_p",
+          "operation": "prepend",
+          "value": "inpan",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "-an": {
+      "type": "suffix",
+      "form": "-an",
+      "position": "suffix",
+      "category": "referential",
+      "function": "indicative",
+      "tense_aspect": "np",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "an_referential_np",
+          "operation": "append",
+          "value": "an",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "-in-...-an": {
+      "type": "circumfix",
+      "form": "-in-...-an",
+      "position": ["infix", "suffix"],
+      "category": "referential",
+      "function": "indicative",
+      "tense_aspect": "p",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "in_an_referential_p",
+          "operation": "infix_and_suffix",
+          "infix": "in",
+          "suffix": "an",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "na-...-an": {
+      "type": "circumfix",
+      "form": "na-...-an",
+      "position": ["prefix", "suffix"],
+      "category": "referential",
+      "function": "potential",
+      "tense_aspect": "np",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "na_an_referential_np",
+          "operation": "wrap",
+          "prefix": "na",
+          "suffix": "an",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "a-...-an": {
+      "type": "circumfix",
+      "form": "a-...-an",
+      "position": ["prefix", "suffix"],
+      "category": "referential",
+      "function": "potential",
+      "tense_aspect": "p",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "a_an_referential_p",
+          "operation": "wrap",
+          "prefix": "a",
+          "suffix": "an",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "paka-...-an": {
+      "type": "circumfix",
+      "form": "paka-...-an",
+      "position": ["prefix", "suffix"],
+      "category": "referential",
+      "function": "non_deliberate",
+      "tense_aspect": "np",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "paka_an_referential_np",
+          "operation": "wrap",
+          "prefix": "paka",
+          "suffix": "an",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "aka-...-an": {
+      "type": "circumfix",
+      "form": "aka-...-an",
+      "position": ["prefix", "suffix"],
+      "category": "referential",
+      "function": "non_deliberate",
+      "tense_aspect": "p",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "aka_an_referential_p",
+          "operation": "wrap",
+          "prefix": "aka",
+          "suffix": "an",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "pan-...-en": {
+      "type": "circumfix",
+      "form": "pan-...-en",
+      "position": ["prefix", "suffix"],
+      "category": "agentive",
+      "function": "neutral",
+      "tense_aspect": "np",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "pan_en_agentive_np",
+          "operation": "wrap",
+          "prefix": "pan",
+          "suffix": "en",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "pinan-": {
+      "type": "prefix",
+      "form": "pinan-",
+      "position": "prefix",
+      "category": "agentive",
+      "function": "neutral",
+      "tense_aspect": "p",
+      "voice": "passive",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "pinan_agentive_p",
+          "operation": "prepend",
+          "value": "pinan",
+          "conditions": {}
+        }
+      ]
+    },
+
+    "-y": {
+      "type": "suffix",
+      "form": "-y",
+      "position": "suffix",
+      "category": "linking_marker",
+      "function": "Attaches y to vowel-final roots.",
+      "rules": [
+        {
+          "rule_id": "Y_001",
+          "operation": "append",
+          "value": "y",
+          "underlying": "na",
+          "surface_form": "y",
+          "separator": " ",
+          "conditions": {
+            "root_ends_with_vowel": true
+          }
+        }
+      ]
+    },
+
+    "-m": {
+      "type": "suffix",
+      "form": "-m",
+      "position": "suffix",
+      "category": "clitic",
+      "function": "Attaches the surface clitic -m, corresponding to the underlying clitic mo, to vowel-final stems.",
+      "rules": [
+        {
+          "rule_id": "M_001",
+          "operation": "append",
+          "value": "m",
+          "underlying": "mo",
+          "surface_form": "m",
+          "separator": " ",
+          "conditions": {
+            "root_ends_with_vowel": true
+          }
+        }
+      ]
+    },
+
+    "-k": {
+      "type": "suffix",
+      "form": "-k",
+      "position": "suffix",
+      "category": "clitic",
+      "function": "Attaches the surface clitic -k, corresponding to the underlying clitic ko, to vowel-final stems.",
+      "rules": [
+        {
+          "rule_id": "K_001",
+          "operation": "append",
+          "value": "k",
+          "underlying": "ko",
+          "surface_form": "k",
+          "separator": " ",
+          "conditions": {
+            "root_ends_with_vowel": true
+          }
+        }
+      ]
+    },
+
+    "maN-": {
+      "type": "prefix",
+      "form": "maN-",
+      "position": "prefix",
+      "category": "active",
+      "function": "Indicative with implicit transitivity",
+      "tense_aspect": "non-past",
+      "voice": "active",
+      "transitivity": "implicit",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "MANG_001",
+          "operation": "nasal_replacement",
+          "prefix": "maN",
+          "assimilate": true,
+          "conditions": {}
+        }
+      ]
+    },
+
+    "aN-": {
+      "type": "prefix",
+      "form": "aN-",
+      "position": "prefix",
+      "category": "active",
+      "function": "Indicative with implicit transitivity",
+      "tense_aspect": "past",
+      "voice": "active",
+      "transitivity": "implicit",
+      "compatible_pos": ["verb"],
+      "rules": [
+        {
+          "rule_id": "AN_001",
+          "operation": "nasal_replacement",
+          "prefix": "aN",
+          "default_nasal": "n",
+          "assimilate": false,
+          "strict": true,
+          "conditions": {}
+        }
+      ]
+    }
+  }
+}

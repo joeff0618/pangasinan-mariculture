@@ -1,0 +1,122 @@
+Handle reduplication(Too complicated)
+        
+Source/s:
+    https://scholarspace.manoa.hawaii.edu/server/api/core/bitstreams/e912e166-fdcc-47af-a8c2-165dbabf89d8/content
+
+    Carl Rubino. 2013. Reduplication.
+    In: Dryer, Matthew S. & Haspelmath, Martin (eds.)
+    WALS Online (v2020.6) [Data set]. Zenodo.
+    https://doi.org/10.5281/zenodo.23010827
+    (Available online at http://wals.info/chapter/27, Accessed on 2026-11-21.)
+
+To implement:
+    - Handle the form attribute in the lexicon when using morphological analyser
+
+Missing Words:
+    Analysis complete!
+    Total rows analyzed: 122
+    Phrases containing unknown words: 45
+    Word entries containing unknown words: 42
+    Unique unknown words: 99
+    Output saved to: /home/karl/Documents/NLP_Morphological_Analyser/Pangasinan_Corpus_Marked.csv
+
+    Unique unknown words:
+    Alang
+    Atagey
+    Babaku
+    Baliwasan
+    Baliwit
+    Baloto
+    Balulang
+    Bangwit
+    Banowit
+    Begsay
+    Bobo
+    Bugi
+    Bulóng
+    Dake
+    Gamiton
+    Gilon
+    I-check
+    Ipalpa
+    Iparpa
+    Isapbit
+    Kiwkiw
+    Lamos
+    Mahalaga
+    Man-asok
+    Man-urna
+    Manbatak
+    Manpaleg
+    Mansagwan
+    Mansasalambáw
+    Mansubli
+    Obserbaan
+    Pakiwit
+    Paleg
+    Panagkalap
+    Panagkemel
+    Panaligan
+    Parukdok
+    Payakyak
+    Penir
+    Pinindar
+    Pisga
+    Puket
+    Sabukol
+    Sagsáp
+    Sakupit
+    Salambaw-bugton
+    Salambaw-inalong
+    Siwísiwí
+    Tabal
+    Tabiog
+    Tagá
+    Taksay
+    Talakeb
+    Tuyó
+    Unla
+    Unpapaway
+    Urán
+    abay
+    apdo
+    atagey
+    baloto
+    bangka
+    bangus
+    batikwas
+    daluyon
+    danom
+    etab
+    gamit
+    kada
+    kailangan
+    kalidad
+    kalukor
+    kape
+    lalagyan
+    lalaki
+    ligtas
+    mababaw
+    makala
+    manbintol
+    mansiral
+    maringgas
+    masapbay
+    nabwas
+    narel
+    nu
+    palengke
+    panag-ala
+    panag-alaga
+    panag-preserba
+    panangala
+    pasabing
+    puket
+    sobra
+    ta
+    tabal
+    tabóy
+    taéw
+    ulan
+    walad

@@ -1,0 +1,396 @@
+{
+  "ya": {
+    "translations": [
+      {
+        "pos": "pronoun",
+        "english": ["this"],
+        "form": "base"
+      }
+    ]
+  },
+  "yabét": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["hand something over"],
+        "form": "i-"
+      }
+    ]
+  },
+  "yagyág": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["fall", "falling"],
+        "form": "man-"
+      }
+    ]
+  },
+  "yakét": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["sap"],
+        "form": "base"
+      }
+    ]
+  },
+  "yálay": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["offer"],
+        "form": "base"
+      }
+    ]
+  },
+  "yáman": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["wealth"],
+        "form": "base"
+      }
+    ]
+  },
+  "mayáman": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["wealthy"],
+        "form": "base"
+      }
+    ]
+  },
+  "yamót": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["secret"],
+        "form": "base"
+      }
+    ]
+  },
+  "yan": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["put"],
+        "form": "i-"
+      }
+    ]
+  },
+  "íyan": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["contents"],
+        "form": "base"
+      }
+    ]
+  },
+  "paniínan": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["container", "storage place"],
+        "form": "base"
+      }
+    ]
+  },
+  "yánoyáno": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["playful"],
+        "form": "base"
+      }
+    ]
+  },
+  "yaóng": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["deep plate"],
+        "form": "base"
+      }
+    ]
+  },
+  "yapák": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["step on", "tread on"],
+        "form": "-an"
+      }
+    ]
+  },
+  "yapákyapák": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["stamp", "trample"],
+        "form": "base"
+      }
+    ]
+  },
+  "yári": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["completion"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["finish completely", "bring to fruition"],
+        "form": "base"
+      }
+    ]
+  },
+  "kayári": {
+    "translations": [
+      {
+        "pos": "adverb",
+        "english": ["after", "afterward"],
+        "form": "base"
+      }
+    ]
+  },
+  "kayarián": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["right to property", "ownership"],
+        "form": "base"
+      }
+    ]
+  },
+  "nayári": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["possible", "able (to be done)"],
+        "form": "base"
+      }
+    ]
+  },
+  "pakayári": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["ability", "ascendancy", "force", "might", "power"],
+        "form": "base"
+      }
+    ]
+  },
+  "yátol": {
+    "translations": [
+      {
+        "pos": "other",
+        "english": ["see átol"],
+        "form": "base"
+      }
+    ]
+  },
+  "yatyát": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["width", "unnecessary length", "prolongation of action"],
+        "form": "base"
+      }
+    ]
+  },
+  "yegyég": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["tremor", "earthquake", "shaking of a building reminiscent of an earthquake"],
+        "form": "base"
+      }
+    ]
+  },
+  "yÉlo": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["ice"],
+        "form": "base"
+      }
+    ]
+  },
+  "yo": {
+    "translations": [
+      {
+        "pos": "pronoun",
+        "english": ["your", "by you (plural addressee)"],
+        "form": "attributive"
+      },
+      {
+        "pos": "noun",
+        "english": ["ray", "shark"],
+        "form": "base"
+      }
+    ]
+  },
+  "kayó": {
+    "translations": [
+      {
+        "pos": "pronoun",
+        "english": ["you (plural)"],
+        "form": "topic"
+      }
+    ]
+  },
+  "sikayó": {
+    "translations": [
+      {
+        "pos": "pronoun",
+        "english": ["you (plural)"],
+        "form": "independent"
+      }
+    ]
+  },
+  "yogtán": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["younger sibling"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["produce a younger sibling for one's children"],
+        "form": "man-"
+      }
+    ]
+  },
+  "kayogtanán": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["youngest child", "last child"],
+        "form": "base"
+      }
+    ]
+  },
+  "yogyóg": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["shake"],
+        "form": "i-"
+      }
+    ]
+  },
+  "yókyok": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["bow the head in discouragement"],
+        "form": "on-"
+      },
+      {
+        "pos": "verb",
+        "english": ["wash something by repeatedly dipping it in water and lifting it out"],
+        "form": "man-"
+      }
+    ]
+  },
+  "yomáñg": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["something commonplace and little appreciated but more difficult, valuable, or worthwhile than it appears"],
+        "form": "base"
+      }
+    ]
+  },
+  "mayomáñg": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["commonplace", "deprecated"],
+        "form": "base"
+      }
+    ]
+  },
+  "yómbañg": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["cured (of boils and similar skin eruptions)"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["heal", "become better (of boils, etc.)"],
+        "form": "on-"
+      }
+    ]
+  },
+  "yómis": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["neat"],
+        "form": "base"
+      }
+    ]
+  },
+  "yóñgyoñg": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["shelter", "shed"],
+        "form": "base"
+      }
+    ]
+  },
+  "yoñgyóñg": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["bend to look at what someone is writing or doing", "bend over under the weight of fruit or leaves"],
+        "form": "on-"
+      }
+    ]
+  },
+  "yopót": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["empty completely"],
+        "form": "i-"
+      }
+    ]
+  },
+  "yóro": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["knife", "dagger"],
+        "form": "base"
+      }
+    ]
+  },
+  "yosáos": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["tell"],
+        "form": "man-"
+      }
+    ]
+  },
+  "yóyo": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["yoyo"],
+        "form": "base"
+      }
+    ]
+  }
+}

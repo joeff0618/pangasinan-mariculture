@@ -1,0 +1,1447 @@
+{
+  "gabáy": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["desired", "wanted", "liked (by)"],
+        "form": "base"
+      }
+    ]
+  },
+  "gabiáñg": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["rip", "tear", "tear something violently"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gabinÉtE": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["cabinet (governmental)"],
+        "form": "base"
+      }
+    ]
+  },
+  "gábot": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["unsalted lard"],
+        "form": "base"
+      }
+    ]
+  },
+  "gaém": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["group of persons"],
+        "form": "base"
+      }
+    ]
+  },
+  "gaér": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["dedication", "conscientiousness"],
+        "form": "base"
+      },
+      {
+        "pos": "noun",
+        "english": ["residue", "dregs"],
+        "form": "base"
+      }
+    ]
+  },
+  "gágal": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["chew betel nut prepared with lime and pepper leaves"],
+        "form": "base"
+      }
+    ]
+  },
+  "gágalen": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["betel nut prepared for chewing"],
+        "form": "base"
+      }
+    ]
+  },
+  "gagála": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["aim", "purpose"],
+        "form": "base"
+      }
+    ]
+  },
+  "gála": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["come"],
+        "form": "imperative"
+      }
+    ]
+  },
+  "gálañg": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["respect", "honor"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["respect", "honor"],
+        "form": "man-"
+      }
+    ]
+  },
+  "magálañg": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["respectful", "polite"],
+        "form": "base"
+      }
+    ]
+  },
+  "galáw": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["game"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["move", "play"],
+        "form": "man-"
+      }
+    ]
+  },
+  "galáwgálaw": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["toy"],
+        "form": "base"
+      }
+    ]
+  },
+  "pangalawán": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["source of amusement"],
+        "form": "base"
+      }
+    ]
+  },
+  "kagagálaw": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["action"],
+        "form": "base"
+      }
+    ]
+  },
+  "gáli": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["come"],
+        "form": "base"
+      }
+    ]
+  },
+  "gálip": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["slice"],
+        "form": "man-"
+      }
+    ]
+  },
+  "galís": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["slipperiness"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["become slippery"],
+        "form": "on-"
+      }
+    ]
+  },
+  "galóñggoñg": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["sea fish about the size of a herring but with rounded body"],
+        "form": "base"
+      }
+    ]
+  },
+  "galót": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["print"],
+        "form": "base"
+      }
+    ]
+  },
+  "pagalótan": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["printing press"],
+        "form": "base"
+      }
+    ]
+  },
+  "gamál": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["invite help in harvesting one's crops", "provide food for harvesters"],
+        "form": "base"
+      }
+    ]
+  },
+  "gamét": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["finger", "toe", "claw"],
+        "form": "base"
+      }
+    ]
+  },
+  "gámor": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["witchcraft"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["bewitch"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gamór": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["achieve", "obtain"],
+        "form": "base"
+      }
+    ]
+  },
+  "gána": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["become beautiful"],
+        "form": "on-"
+      }
+    ]
+  },
+  "magána": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["beautiful", "pretty"],
+        "form": "base"
+      }
+    ]
+  },
+  "magangána": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["quite nice", "not too bad"],
+        "form": "base"
+      }
+    ]
+  },
+  "ganáganá": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["everything", "every", "all"],
+        "form": "base"
+      }
+    ]
+  },
+  "gánas": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["appetite"],
+        "form": "base"
+      }
+    ]
+  },
+  "gánat": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["hurry", "be in a hurry"],
+        "form": "man-"
+      },
+      {
+        "pos": "verb",
+        "english": ["be in a hurry"],
+        "form": "on-"
+      }
+    ]
+  },
+  "ganchílyo": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["crocheting hook"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["crochet"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gangán": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["order", "direction"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["order", "direct"],
+        "form": "man-"
+      }
+    ]
+  },
+  "igagangán": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["servant"],
+        "form": "base"
+      }
+    ]
+  },
+  "gánilgil": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["speak in a broken or trembling voice"],
+        "form": "man-"
+      }
+    ]
+  },
+  "ganó": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["proximate (of time)"],
+        "form": "base"
+      }
+    ]
+  },
+  "aganó": {
+    "translations": [
+      {
+        "pos": "adverb",
+        "english": ["soon", "not for long"],
+        "form": "base"
+      }
+    ]
+  },
+  "maganó": {
+    "translations": [
+      {
+        "pos": "adverb",
+        "english": ["for a minute", "shortly"],
+        "form": "base"
+      }
+    ]
+  },
+  "kaganó": {
+    "translations": [
+      {
+        "pos": "adverb",
+        "english": ["soon"],
+        "form": "base"
+      }
+    ]
+  },
+  "gánso": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["goose"],
+        "form": "base"
+      }
+    ]
+  },
+  "gáor": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["row a boat"],
+        "form": "man-"
+      },
+      {
+        "pos": "noun",
+        "english": ["oar"],
+        "form": "base"
+      }
+    ]
+  },
+  "gápil": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["weakness"],
+        "form": "base"
+      }
+    ]
+  },
+  "magápil": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["thin"],
+        "form": "base"
+      }
+    ]
+  },
+  "gapó": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["start"],
+        "form": "on-"
+      },
+      {
+        "pos": "noun",
+        "english": ["beginning", "cause", "origin"],
+        "form": "base"
+      }
+    ]
+  },
+  "kagapógapó": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["apprentice", "having just begun"],
+        "form": "base"
+      }
+    ]
+  },
+  "garbánzos": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["chick peas"],
+        "form": "base"
+      }
+    ]
+  },
+  "gáriñg": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["rag doll"],
+        "form": "base"
+      }
+    ]
+  },
+  "garíta": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["small store", "store located in owner's house or house-lot"],
+        "form": "base"
+      }
+    ]
+  },
+  "garól": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["crust formed where boiled rice contacts the bottom of the pot"],
+        "form": "base"
+      }
+    ]
+  },
+  "garóñg": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["storehouse for rice"],
+        "form": "base"
+      }
+    ]
+  },
+  "gasáñg": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["smarting pain", "hot", "pungent", "bitter-tasting (of food)"],
+        "form": "base"
+      }
+    ]
+  },
+  "gasolína": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["gasoline"],
+        "form": "base"
+      }
+    ]
+  },
+  "gáspang": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["coarse", "rough"],
+        "form": "base"
+      }
+    ]
+  },
+  "gastós": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["expense"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["spend"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gatá": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["coconut milk"],
+        "form": "base"
+      }
+    ]
+  },
+  "gátañg": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["coconut milk"],
+        "form": "base"
+      }
+    ]
+  },
+  "gátas": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["coconut milk"],
+        "form": "base"
+      }
+    ]
+  },
+  "gatél": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["itching", "scratchy"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["become itchy"],
+        "form": "on-"
+      }
+    ]
+  },
+  "gátgat": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["chew well"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gáton": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["put down"],
+        "form": "i-"
+      },
+      {
+        "pos": "noun",
+        "english": ["part", "separate portion", "unit of a whole"],
+        "form": "base"
+      }
+    ]
+  },
+  "gawá": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["task"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["do", "work", "make"],
+        "form": "man-"
+      }
+    ]
+  },
+  "kagawaán": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["instrument", "tools"],
+        "form": "base"
+      }
+    ]
+  },
+  "gáwat": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["famine"],
+        "form": "base"
+      }
+    ]
+  },
+  "gawíñg": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["be connected"],
+        "form": "on-"
+      }
+    ]
+  },
+  "gayága": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["become happy"],
+        "form": "on-"
+      }
+    ]
+  },
+  "magayága": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["happy"],
+        "form": "base"
+      }
+    ]
+  },
+  "gayágay": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["happy", "joyful"],
+        "form": "base"
+      }
+    ]
+  },
+  "magayágay": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["happy"],
+        "form": "base"
+      }
+    ]
+  },
+  "gayamán": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["centipede"],
+        "form": "base"
+      }
+    ]
+  },
+  "gayáñg": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["pointed object", "arrow"],
+        "form": "base"
+      }
+    ]
+  },
+  "gáyat": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["slit"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["slit"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gayógoy": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["drag an object by a rope fastened around its middle"],
+        "form": "base"
+      }
+    ]
+  },
+  "gebá": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["destroy"],
+        "form": "man-"
+      }
+    ]
+  },
+  "agebá": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["destroyed", "fallen", "collapsed"],
+        "form": "base"
+      }
+    ]
+  },
+  "gelégelé": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["mud fish"],
+        "form": "base"
+      }
+    ]
+  },
+  "gélgel": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["wash or rinse clothes by rubbing one part against another"],
+        "form": "base"
+      }
+    ]
+  },
+  "gémgem": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["handful"],
+        "form": "base"
+      }
+    ]
+  },
+  "genáp": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["perfection", "complete realization"],
+        "form": "base"
+      }
+    ]
+  },
+  "agnáp": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["real"],
+        "form": "base"
+      }
+    ]
+  },
+  "kagnapán": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["realization"],
+        "form": "base"
+      }
+    ]
+  },
+  "magenáp": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["ample", "sufficient"],
+        "form": "base"
+      }
+    ]
+  },
+  "gendát": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["usual", "habitual"],
+        "form": "base"
+      }
+    ]
+  },
+  "geñggéñg": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["spider"],
+        "form": "base"
+      }
+    ]
+  },
+  "gergér": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["cut", "slice"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gesáñg": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["vanish"],
+        "form": "on-"
+      }
+    ]
+  },
+  "getár": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["appointed (time)"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["determine or signal the time for something"],
+        "form": "base"
+      }
+    ]
+  },
+  "getél": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["gather", "pluck", "pick (flowers, etc.)"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gétget": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["fold in the skin on arms or legs of a young child"],
+        "form": "base"
+      }
+    ]
+  },
+  "gígi": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["fussy"],
+        "form": "base"
+      }
+    ]
+  },
+  "gigiám": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["be frightened or startled by something falling"],
+        "form": "base"
+      }
+    ]
+  },
+  "gíkgik": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["swallow (bird)"],
+        "form": "base"
+      }
+    ]
+  },
+  "gilábot": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["cross-eyed"],
+        "form": "base"
+      }
+    ]
+  },
+  "gilás": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["rustling of leaves"],
+        "form": "base"
+      }
+    ]
+  },
+  "giláta": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["ant"],
+        "form": "base"
+      }
+    ]
+  },
+  "gilíg": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["edge"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["put at the edge"],
+        "form": "on-, i-"
+      }
+    ]
+  },
+  "gíliñg": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["grind"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gilitán": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["very small variety of clam"],
+        "form": "base"
+      }
+    ]
+  },
+  "gímper": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["save", "be thrifty"],
+        "form": "man-"
+      }
+    ]
+  },
+  "panaggímper": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["thrift"],
+        "form": "base"
+      }
+    ]
+  },
+  "gínlep": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["shiny", "fine quality and appearance (of clothes)"],
+        "form": "base"
+      }
+    ]
+  },
+  "gínto": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["gold"],
+        "form": "base"
+      }
+    ]
+  },
+  "gipít": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["lack of time"],
+        "form": "base"
+      }
+    ]
+  },
+  "girí": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["skin disease (general term)"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["be affected by skin disease"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gisá": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["sauté"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gisántEs": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["green peas"],
+        "form": "base"
+      }
+    ]
+  },
+  "gítgit": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["insist"],
+        "form": "on-"
+      }
+    ]
+  },
+  "gíwgiw": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["tremble"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gíya": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["guide"],
+        "form": "base"
+      }
+    ]
+  },
+  "guía": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["guide"],
+        "form": "base"
+      }
+    ]
+  },
+  "gía": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["guide"],
+        "form": "base"
+      }
+    ]
+  },
+  "glória": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["glory"],
+        "form": "base"
+      }
+    ]
+  },
+  "guántEs": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["glove"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["put gloves on"],
+        "form": "man-"
+      }
+    ]
+  },
+  "guápo": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["handsome"],
+        "form": "base"
+      }
+    ]
+  },
+  "guapíto": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["handsome (usually said of a child)"],
+        "form": "base"
+      }
+    ]
+  },
+  "guárdia": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["watchman"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["guard"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gobErnadór": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["governor"],
+        "form": "base"
+      }
+    ]
+  },
+  "gobiÉrno": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["government"],
+        "form": "base"
+      }
+    ]
+  },
+  "gúgu": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["rub", "scratch"],
+        "form": "man-"
+      }
+    ]
+  },
+  "guláman": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["extract from agar-agar seaweed used to prepare jelly-like dessert"],
+        "form": "base"
+      }
+    ]
+  },
+  "golígol": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["fever"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["have a fever"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gólis": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["line"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["make or draw a line"],
+        "form": "man-"
+      }
+    ]
+  },
+  "goló": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["disrupt", "ruin", "make trouble"],
+        "form": "man-"
+      }
+    ]
+  },
+  "golóñggolóñg": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["steel chain or rope"],
+        "form": "base"
+      }
+    ]
+  },
+  "gunaét": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["ambition", "wish", "what one would like to be or achieve"],
+        "form": "base"
+      }
+    ]
+  },
+  "gundól": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["kind of melon shaped like a large cucumber, usually candied"],
+        "form": "base"
+      }
+    ]
+  },
+  "gongóna": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["surprise", "present", "reward"],
+        "form": "base"
+      }
+    ]
+  },
+  "gonígon": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["problem", "trouble"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["be troubling"],
+        "form": "on-"
+      }
+    ]
+  },
+  "gonóy": {
+    "translations": [
+      {
+        "pos": "other",
+        "english": [],
+        "form": "base"
+      }
+    ]
+  },
+  "nagonóyan": {
+    "translations": [
+      {
+        "pos": "adverb",
+        "english": ["by and by", "later on"],
+        "form": "base"
+      }
+    ]
+  },
+  "góra": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["cap", "hat"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["put on a hat"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gorábis": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["wooden match"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["strike a match"],
+        "form": "base"
+      }
+    ]
+  },
+  "gorágor": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["rub"],
+        "form": "man-"
+      }
+    ]
+  },
+  "górgor": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["rub"],
+        "form": "base"
+      }
+    ]
+  },
+  "gústo": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["liked", "wanted"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["like someone"],
+        "form": "man-"
+      }
+    ]
+  },
+  "gótgot": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["trouble", "misunderstanding"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["make trouble"],
+        "form": "on-"
+      }
+    ]
+  },
+  "góto": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["tripe"],
+        "form": "base"
+      }
+    ]
+  },
+  "góyaét": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["jealous"],
+        "form": "base"
+      },
+      {
+        "pos": "verb",
+        "english": ["become jealous"],
+        "form": "on-"
+      }
+    ]
+  },
+  "goyór": {
+    "translations": [
+      {
+        "pos": "verb",
+        "english": ["pull", "drag"],
+        "form": "man-"
+      }
+    ]
+  },
+  "grádo": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["grade"],
+        "form": "base"
+      }
+    ]
+  },
+  "gramática": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["grammar"],
+        "form": "base"
+      }
+    ]
+  },
+  "granátE": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["reddish-purple"],
+        "form": "base"
+      }
+    ]
+  },
+  "grándE": {
+    "translations": [
+      {
+        "pos": "adjective",
+        "english": ["lavish", "on a grand scale"],
+        "form": "base"
+      }
+    ]
+  },
+  "grípo": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["tap", "faucet"],
+        "form": "base"
+      }
+    ]
+  },
+  "groserí": {
+    "translations": [
+      {
+        "pos": "noun",
+        "english": ["grocery store"],
+        "form": "base"
+      }
+    ]
+  }
+}
